@@ -30,6 +30,6 @@ vfs,      data, fat,     0x2C0000, 0x140000,
 ```sh
 cd ~/tinypico/micropython/ports/esp32
 make submodules
-make clean BOARD=BOARD=UM_TINYPICO
+make clean BOARD=UM_TINYPICO
 make BOARD=UM_TINYPICO USER_C_MODULES=~/tinypico/modules/micropython.cmake
 ```
