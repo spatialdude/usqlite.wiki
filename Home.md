@@ -1,1 +1,1 @@
-Welcome to the usqlite wiki!
+Welcome to the μSQLite wiki!
