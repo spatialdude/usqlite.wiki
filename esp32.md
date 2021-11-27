@@ -2,6 +2,8 @@
 
 The typical method of compiling `usqlite` for [ESP32](https://www.espressif.com/en/products/socs/esp32) based devices is to use the `USER_C_MODULES` parameter with `make`.
 
+See also [MicroPython port to the ESP32](https://github.com/micropython/micropython/tree/master/ports/esp32/#micropython-port-to-the-esp32)
+
 ## [TinyPICO](https://www.tinypico.com/)
 
 [[https://micropython.org/resources/micropython-media/boards/UM_TINYPICO/tinypico-v2-both.jpg]]
