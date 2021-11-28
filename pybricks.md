@@ -2,7 +2,7 @@
 
 ### Getting started
 
-The brief instructions below describe how to create a build of [Pybricks](https://pybricks.com/) for [LEGO® MINDSTORMS EV3](http://www.lego.com/en-us/mindstorms/products/mindstorms-ev3-31313) with `usqlite` included. 
+The brief instructions below describe how to create a build of [Pybricks](https://pybricks.com/) for [LEGO® MINDSTORMS EV3](http://www.lego.com/en-us/mindstorms/products/mindstorms-ev3-31313) with `usqlite` included. The instructions assume you have already have installed the the development tools and perquisites. For more details on setting up your [Pybricks development](https://github.com/pybricks/pybricks-micropython#development) environment also refer to [www.ev3dev.org](https://www.ev3dev.org/).
 
 * Clone the [Pybricks repository](https://github.com/pybricks/pybricks-micropython) into your project folder (e.g. `bricks`)
 * Clone `usqlite` into the `pybricks-micropython` source root folder
