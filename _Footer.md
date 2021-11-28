@@ -1,1 +1,1 @@
-LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site
+LEGO® and MINDSTORMS® are a trademarks of the LEGO Group of companies which does not sponsor, authorize or endorse this site
