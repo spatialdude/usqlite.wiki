@@ -1,4 +1,4 @@
-# Pybricks
+# Pybricks for smart LEGO® hubs
 
 ### Getting started
 
