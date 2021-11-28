@@ -17,7 +17,7 @@ git clone https://github.com/spatialdude/usqlite
 make ev3dev-armel
 ```
 
-If there were no build errors, copy the build to the EV3. The default password is `maker`.
+If there were no build errors, copy the build to the EV3. The default EV3 password is `maker`.
 
 ```
 scp bricks/ev3dev/pybricks-micropython robot@ev3dev:~
