@@ -6,4 +6,4 @@
 * [Raspberry Pi Pico](https://github.com/spatialdude/usqlite/wiki/rp2)
 * [Unix](https://github.com/spatialdude/usqlite/wiki/unix)
 * [Windows](https://github.com/spatialdude/usqlite/wiki/windows)
-* [Pybricks](https://github.com/spatialdude/usqlite/wiki/pybricks)
+* [Pybricks for smart LEGO® hubs](https://github.com/spatialdude/usqlite/wiki/pybricks)
