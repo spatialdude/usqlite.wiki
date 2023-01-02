@@ -1,4 +1,4 @@
-# Unix
+# Unix/Linux
 
 The typical method of compiling `usqlite` for Unix/Linux systems is to use the `USER_C_MODULES` parameter with `make`.
 
