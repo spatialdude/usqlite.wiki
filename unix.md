@@ -1,6 +1,6 @@
-# Unix/Linux
+# Unix/Linux (including macOS)
 
-The typical method of compiling `usqlite` for Unix/Linux systems is to use the `USER_C_MODULES` parameter with `make`.
+The typical method of compiling `usqlite` for [MicroPython on Unix/Linux systems](https://github.com/micropython/micropython/blob/master/ports/unix/README.md) is to use the `USER_C_MODULES` parameter with `make`.
 
 e.g. Compiling on a Linux system with a project root folder in the home directory named `myproject`
 
